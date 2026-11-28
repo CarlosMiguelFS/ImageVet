@@ -7,11 +7,11 @@
 /// Os valores também podem vir do build:
 /// `flutter build web --dart-define=SUPABASE_URL=https://xxxx.supabase.co --dart-define=SUPABASE_PUBLISHABLE_KEY=sb_publishable_...`
 abstract final class SupabaseConfig {
-  static const url = String.fromEnvironment('SUPABASE_URL', defaultValue: 'https://lcfwmnafpswlgmkxwlnl.supabase.co');
+  static const url = String.fromEnvironment('SUPABASE_URL', defaultValue: 'https://yuxsylfbzuglozrcpvun.supabase.co');
 
   static const publishableKey = String.fromEnvironment(
     'SUPABASE_PUBLISHABLE_KEY',
-    defaultValue: 'sb_publishable_MfjS4uBHDZ7bpZdCYf5Wyw_Ae2Ltgw9',
+    defaultValue: 'sb_publishable_8x58bp-sPSoLWWGDoruDMg_zzXFAKJ5',
   );
 
   /// Sem URL o app funciona sem login, com o progresso salvo só no aparelho.

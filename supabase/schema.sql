@@ -495,9 +495,9 @@
     if not found then
       raise exception 'Questão inválida' using errcode = '22023';
     end if;
-    -- p_alternativa nula = tempo esgotado. O tempo total vai de 15 s a 70 s (+15 s da ajuda).
+    -- p_alternativa nula = tempo esgotado. O tempo total vai de 15 s a 5 min (+15 s da ajuda).
     if (p_alternativa is not null and (p_alternativa < 0 or p_alternativa >= v_gabarito.total_alternativas))
-      or p_tempo_total is null or p_tempo_total < 15 or p_tempo_total > 85
+      or p_tempo_total is null or p_tempo_total < 15 or p_tempo_total > 315
       or p_tempo_restante is null or p_tempo_restante < 0 or p_tempo_restante > p_tempo_total then
       raise exception 'Resposta inválida' using errcode = '22023';
     end if;

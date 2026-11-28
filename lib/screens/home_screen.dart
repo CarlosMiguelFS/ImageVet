@@ -854,7 +854,7 @@ void _showHowToPlay(BuildContext context) => showModalBottomSheet<void>(
         SizedBox(height: 18),
         _Rule('❤️', 'Você tem 3 vidas. Errar ou deixar o tempo acabar custa uma.'),
         _Rule('🔥', 'Acertos seguidos viram combo: x1,5 com 3, x2 com 5 e x3 com 8.'),
-        _Rule('⏱️', 'Quanto mais rápido você responde, mais pontos ganha.'),
+        _Rule('⏱️', 'Cada questão tem até 5 minutos. Quanto mais rápido você responde, mais pontos ganha.'),
         _Rule('💎', 'Cada acerto dá moedas para usar nas ajudas: 50/50, +15s e pular.'),
         _Rule('⭐', 'Nas partidas de 10 questões, 5 acertos = 1 estrela, 7 = 2 e 9 = 3.'),
         _Rule('✨', 'Ganhe XP para subir de nível e desbloquear conquistas.'),

@@ -119,7 +119,7 @@ void main() {
     expect(g.lives, 2);
     expect(g.combo, 0);
     g.next();
-    for (var i = 0; i < 200 && !g.isAnswered; i++) {
+    for (var i = 0; i < 400 && !g.isAnswered; i++) {
       g.tick();
     }
     expect(g.outcome!.timedOut, isTrue);

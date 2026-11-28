@@ -100,11 +100,11 @@ class GameController extends ChangeNotifier {
 
   double get multiplier => multiplierFor(combo);
 
-  /// No modo Sobrevivência o tempo cai a cada 5 questões (mínimo de 15 s).
+  /// No modo Sobrevivência o tempo cai 30 s a cada 5 questões (mínimo de 1 minuto).
   int get _timeForCurrent {
     final base = item.seconds;
     if (mode == GameMode.classic) return base;
-    return max(15, base - 4 * (answered ~/ 5));
+    return max(60, base - 30 * (answered ~/ 5));
   }
 
   void _refill() {

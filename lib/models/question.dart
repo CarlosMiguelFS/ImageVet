@@ -72,9 +72,8 @@ class QuizItem {
   int originalIndex(int shown) => _order[shown];
   int get correctIndex => _order.indexOf(question.answer);
 
-  /// Tempo base para responder: textos longos ganham mais tempo.
-  int get seconds {
-    final chars = question.question.length + question.options.fold<int>(0, (sum, o) => sum + o.length);
-    return (chars / 14).round().clamp(25, 70);
-  }
+  /// Tempo para responder cada questão: 5 minutos.
+  static const timeLimit = 300;
+
+  int get seconds => timeLimit;
 }

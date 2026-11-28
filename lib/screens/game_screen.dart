@@ -423,11 +423,13 @@ class _TimerRing extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = seconds <= 5
+    final color = seconds <= 10
         ? AppColors.coralInk
-        : seconds <= 10
+        : seconds <= 30
         ? AppColors.amberInk
         : AppColors.brand600;
+    // Mostra minutos e segundos (5:00, 0:45...).
+    final label = '${seconds ~/ 60}:${(seconds % 60).toString().padLeft(2, '0')}';
     return Semantics(
       label: '$seconds segundos',
       child: SizedBox.square(
@@ -446,8 +448,8 @@ class _TimerRing extends StatelessWidget {
               child: paused
                   ? const Icon(Icons.pause_rounded, size: 18, color: AppColors.inkMuted)
                   : Text(
-                      '$seconds',
-                      style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: color),
+                      label,
+                      style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600, color: color),
                     ),
             ),
           ],
